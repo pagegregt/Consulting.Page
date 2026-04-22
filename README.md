@@ -1,0 +1,2 @@
+# Consulting.Page
+AI Content
